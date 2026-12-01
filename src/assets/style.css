@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+    --font-wows: "WoWSFont", "Bahnschrift", "DIN Alternate", "Roboto", "Arial Narrow", sans-serif;
+}
+
+@layer components {
+    .main-text {
+        @apply text-white font-wows text-shadow-slate-800 text-shadow-md
+    }
+
+    .bg-main-blue {
+        @apply bg-[#344b6f]
+    }
+
+    .bg-secondary-blue {
+        @apply bg-[#293b57]
+    }
+
+    .settings-button {
+        @apply w-[90%] h-10 ml-auto mr-auto text-xl bg-[#308591] rounded border border-[#4ea4b0] hover:cursor-pointer hover:brightness-115 transition
+    }
+}
+
+@font-face {
+    font-family: "WoWSFont";
+    src: url("./fonts/ALSWagon_Display_Regular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
