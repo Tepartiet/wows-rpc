@@ -60,7 +60,7 @@ fn get_folder(app: tauri::AppHandle) -> Option<String> {
 #[tauri::command]
 async fn start_client(app: tauri::AppHandle) -> Option<bool> {
     let connect_task = tauri::async_runtime::spawn_blocking(move || {
-        let mut client = DiscordIpcClient::new(""); // Token here
+        let mut client = DiscordIpcClient::new("1544618634155008020");
         client.connect().map(|_| client)
     });
 
@@ -145,9 +145,10 @@ pub fn run() {
             let menu = Menu::with_items(app, &[&quit_i])?;
 
             let tray = TrayIconBuilder::new()
-              .menu(&menu)
-              .show_menu_on_left_click(false)
-              .on_tray_icon_event(|tray, event| {
+                .icon(app.default_window_icon().unwrap().clone())
+                .menu(&menu)
+                .show_menu_on_left_click(false)
+                .on_tray_icon_event(|tray, event| {
                     if let TrayIconEvent::Click {
                         button: MouseButton::Left,
                         button_state: MouseButtonState::Up,
