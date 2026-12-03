@@ -24,6 +24,8 @@ function getBattleType(battleType: BattleType) {
   switch (battleType) {
     case "CooperativeBattle": return "Co-op Battle";
     case "RandomBattle": return "Random Battle";
+    case "PVEBattle": return "Operations";
+    case "RankedBattle": return "Ranked"
     default: return "Unknown battle type";
   }
 }

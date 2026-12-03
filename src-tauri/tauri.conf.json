@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "wows-rpc",
+  "productName": "WoWS RPC",
   "version": "0.1.0",
   "identifier": "seiagpt.wows-rpc",
   "build": {
@@ -35,6 +35,7 @@
       "icons/128x128@2x.png",
       "icons/icon.icns",
       "icons/icon.ico"
-    ]
+    ],
+    "publisher": "SeiaGPT"
   }
 }

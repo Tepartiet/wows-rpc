@@ -41,7 +41,7 @@ enum ShipClass {
   AirCarrier = "aircarrier"
 }
 
-export type BattleType = "CooperativeBattle" | "RandomBattle" | "undefined";
+export type BattleType = "CooperativeBattle" | "RandomBattle" | "PVEBattle" | "RankedBattle" | "undefined";
 
 export type Activity = "Idle" | {
   Type: BattleType,
